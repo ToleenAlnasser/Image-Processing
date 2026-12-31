@@ -1,1 +1,1 @@
-# Image-Processing-Labs
+# Image-Processing
